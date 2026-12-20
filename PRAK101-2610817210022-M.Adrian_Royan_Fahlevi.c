@@ -9,6 +9,6 @@ int main(){
     printf("Variabel y bernilai  %d\n", y);
     printf("Variabel z bernilai  %d\n", z);
 
-    printf("Hasil dari x ditambah y ditambah z adalah %d\n", x + y + z);
+    printf("Jumlah Variabel tersebut adalah %d\n", x + y + z);
     return 0;
 }
