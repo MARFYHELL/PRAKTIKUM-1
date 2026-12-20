@@ -9,4 +9,4 @@ side_B = b = 5
 side_C = c = 7
 price_per_Meter = d = 85000
 
-print(f"Biaya yang diperlukan Pak Dengklek adalah : {(a+b+c)*d}")
+print(f"Biaya yang diperlukan Pak Dengklek adalah : Rp {(a+b+c)*d}")
